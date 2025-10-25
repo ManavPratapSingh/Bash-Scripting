@@ -1,0 +1,19 @@
+Piping : 
+	eg -> # ls -l /usr/bin | grep bash
+
+Output redirection : 
+	eg -> # echo Hello World > hello.txt
+	      # echo Good day >> hello.text
+	      cat hello.txt <output> Hello World \n Good day
+
+Input redirection :
+	eg -> # wc -w < hello.txt
+	<output> 4
+	# cat << eof
+	-hello world
+	-good day
+	-eof
+	<output> hello world \n good day
+	# wc -w <<< "any string you like" <out> 4
+
+
